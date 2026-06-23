@@ -1,0 +1,1472 @@
+[
+  {
+    "type": "power",
+    "source": "power_supply_module_dual_rail",
+    "target": "low_noise_preamp_module",
+    "voltage": "+12V",
+    "sourcePin": "VOUT+",
+    "targetPin": "VCC+"
+  },
+  {
+    "type": "power",
+    "source": "power_supply_module_dual_rail",
+    "target": "low_noise_preamp_module",
+    "voltage": "-12V",
+    "sourcePin": "VOUT-",
+    "targetPin": "VCC-"
+  },
+  {
+    "type": "power",
+    "source": "power_supply_module_dual_rail",
+    "target": "low_noise_preamp_module",
+    "voltage": "GND",
+    "sourcePin": "GND_OUT",
+    "targetPin": "GND"
+  },
+  {
+    "type": "power",
+    "source": "power_supply_module_dual_rail",
+    "target": "high_gain_op_amp",
+    "voltage": "+12V",
+    "sourcePin": "VOUT+",
+    "targetPin": "VCC+"
+  },
+  {
+    "type": "power",
+    "source": "power_supply_module_dual_rail",
+    "target": "high_gain_op_amp",
+    "voltage": "-12V",
+    "sourcePin": "VOUT-",
+    "targetPin": "VCC-"
+  },
+  {
+    "type": "power",
+    "source": "power_supply_module_dual_rail",
+    "target": "high_gain_op_amp",
+    "voltage": "GND",
+    "sourcePin": "GND_OUT",
+    "targetPin": "GND"
+  },
+  {
+    "type": "power",
+    "source": "power_supply_module_dual_rail",
+    "target": "signal_mixer_opamp",
+    "voltage": "+12V",
+    "sourcePin": "VOUT+",
+    "targetPin": "VCC+"
+  },
+  {
+    "type": "power",
+    "source": "power_supply_module_dual_rail",
+    "target": "signal_mixer_opamp",
+    "voltage": "-12V",
+    "sourcePin": "VOUT-",
+    "targetPin": "VCC-"
+  },
+  {
+    "type": "power",
+    "source": "power_supply_module_dual_rail",
+    "target": "signal_mixer_opamp",
+    "voltage": "GND",
+    "sourcePin": "GND_OUT",
+    "targetPin": "GND"
+  },
+  {
+    "type": "power",
+    "source": "power_supply_module_dual_rail",
+    "target": "precision_rectifier_opamp",
+    "voltage": "+12V",
+    "sourcePin": "VOUT+",
+    "targetPin": "VCC+"
+  },
+  {
+    "type": "power",
+    "source": "power_supply_module_dual_rail",
+    "target": "precision_rectifier_opamp",
+    "voltage": "-12V",
+    "sourcePin": "VOUT-",
+    "targetPin": "VCC-"
+  },
+  {
+    "type": "power",
+    "source": "power_supply_module_dual_rail",
+    "target": "precision_rectifier_opamp",
+    "voltage": "GND",
+    "sourcePin": "GND_OUT",
+    "targetPin": "GND"
+  },
+  {
+    "type": "data",
+    "source": "small_signal_transformer",
+    "target": "precision_rectifier_opamp",
+    "voltage": "mV AC",
+    "sourcePin": "SEC_OUT1",
+    "targetPin": "VIN_AC1"
+  },
+  {
+    "type": "data",
+    "source": "small_signal_transformer",
+    "target": "precision_rectifier_opamp",
+    "voltage": "mV AC",
+    "sourcePin": "SEC_OUT2",
+    "targetPin": "VIN_AC2"
+  },
+  {
+    "type": "data",
+    "source": "low_noise_preamp_module",
+    "target": "high_gain_op_amp",
+    "voltage": "mV",
+    "sourcePin": "VOUT",
+    "targetPin": "VIN+"
+  },
+  {
+    "type": "power",
+    "source": "low_noise_preamp_module",
+    "target": "high_gain_op_amp",
+    "voltage": "GND",
+    "sourcePin": "GND",
+    "targetPin": "VIN-"
+  },
+  {
+    "type": "data",
+    "source": "precision_rectifier_opamp",
+    "target": "signal_mixer_opamp",
+    "voltage": "V DC",
+    "sourcePin": "VOUT_DC",
+    "targetPin": "IN_1"
+  },
+  {
+    "type": "data",
+    "source": "high_gain_op_amp",
+    "target": "signal_mixer_opamp",
+    "voltage": "V DC",
+    "sourcePin": "VOUT",
+    "targetPin": "IN_2"
+  },
+  {
+    "type": "data",
+    "source": "signal_mixer_opamp",
+    "target": "relay_module_dc_control",
+    "voltage": "V DC",
+    "sourcePin": "VOUT",
+    "targetPin": "IN"
+  },
+  {
+    "type": "data",
+    "source": "signal_mixer_opamp",
+    "target": "oscilloscope",
+    "voltage": "V DC",
+    "sourcePin": "VOUT",
+    "targetPin": "CH1"
+  },
+  {
+    "type": "data",
+    "source": "signal_mixer_opamp",
+    "target": "picoammeter_nanovoltmeter",
+    "voltage": "V DC",
+    "sourcePin": "VOUT",
+    "targetPin": "INPUT"
+  },
+  {
+    "type": "power",
+    "source": "signal_mixer_opamp",
+    "target": "picoammeter_nanovoltmeter",
+    "voltage": "GND",
+    "sourcePin": "GND",
+    "targetPin": "COMMON"
+  },
+  {
+    "type": "power",
+    "source": "voltage_regulator",
+    "target": "relay_module_dc_control",
+    "voltage": "+5V regulated",
+    "sourcePin": "VOUT+",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "relay_module_dc_control",
+    "target": "current_limiting_resistor",
+    "voltage": "Load Voltage",
+    "sourcePin": "NO",
+    "targetPin": "IN"
+  },
+  {
+    "type": "power",
+    "source": "current_limiting_resistor",
+    "target": "load_led",
+    "voltage": "Load Voltage",
+    "sourcePin": "OUT",
+    "targetPin": "ANODE"
+  },
+  {
+    "type": "power",
+    "source": "main_power_entry_module",
+    "target": "main_power_disconnect_switch",
+    "sourcePin": "OUT_L",
+    "targetPin": "IN"
+  },
+  {
+    "type": "power",
+    "source": "main_power_entry_module",
+    "target": "main_power_disconnect_switch",
+    "sourcePin": "OUT_N",
+    "targetPin": "IN_N"
+  },
+  {
+    "type": "power",
+    "source": "main_power_disconnect_switch",
+    "target": "reverse_polarity_protection_diode",
+    "sourcePin": "OUT",
+    "targetPin": "IN+"
+  },
+  {
+    "type": "power",
+    "source": "main_power_disconnect_switch",
+    "target": "reverse_polarity_protection_diode",
+    "sourcePin": "OUT_N",
+    "targetPin": "IN-"
+  },
+  {
+    "type": "power",
+    "source": "reverse_polarity_protection_diode",
+    "target": "overcurrent_protection_module",
+    "sourcePin": "OUT+",
+    "targetPin": "IN+"
+  },
+  {
+    "type": "power",
+    "source": "reverse_polarity_protection_diode",
+    "target": "overcurrent_protection_module",
+    "sourcePin": "OUT-",
+    "targetPin": "IN-"
+  },
+  {
+    "type": "power",
+    "source": "overcurrent_protection_module",
+    "target": "buck_boost_converter_module",
+    "sourcePin": "OUT+",
+    "targetPin": "VIN+"
+  },
+  {
+    "type": "power",
+    "source": "overcurrent_protection_module",
+    "target": "buck_boost_converter_module",
+    "sourcePin": "OUT-",
+    "targetPin": "VIN-"
+  },
+  {
+    "type": "power",
+    "source": "buck_boost_converter_module",
+    "target": "output_protection_fuse_holder",
+    "sourcePin": "VOUT+",
+    "targetPin": "IN"
+  },
+  {
+    "type": "power",
+    "source": "output_protection_fuse_holder",
+    "target": "output_terminal_block_positive",
+    "sourcePin": "OUT",
+    "targetPin": "IN"
+  },
+  {
+    "type": "power",
+    "source": "buck_boost_converter_module",
+    "target": "output_terminal_block_negative",
+    "sourcePin": "VOUT-",
+    "targetPin": "IN"
+  },
+  {
+    "type": "power",
+    "source": "buck_boost_converter_module",
+    "target": "esp32_controller_board",
+    "voltage": "12V",
+    "sourcePin": "VOUT+",
+    "targetPin": "VIN"
+  },
+  {
+    "type": "power",
+    "source": "buck_boost_converter_module",
+    "target": "esp32_controller_board",
+    "voltage": "GND",
+    "sourcePin": "VOUT-",
+    "targetPin": "GND"
+  },
+  {
+    "type": "power",
+    "source": "esp32_controller_board",
+    "target": "data_acquisition_shield_sd_usb",
+    "voltage": "3.3V",
+    "sourcePin": "3V3",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "esp32_controller_board",
+    "target": "data_acquisition_shield_sd_usb",
+    "voltage": "GND",
+    "sourcePin": "GND",
+    "targetPin": "GND"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "data_acquisition_shield_sd_usb",
+    "voltage": "3.3V SPI",
+    "sourcePin": "GPIO14",
+    "targetPin": "SD_CLK"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "data_acquisition_shield_sd_usb",
+    "voltage": "3.3V SPI",
+    "sourcePin": "GPIO15",
+    "targetPin": "SD_CMD"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "data_acquisition_shield_sd_usb",
+    "voltage": "3.3V SPI",
+    "sourcePin": "GPIO2",
+    "targetPin": "SD_DAT0"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "emergency_shutdown_button",
+    "sourcePin": "GPIO34",
+    "targetPin": "SIG"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "rpm_sensor_magnetic",
+    "sourcePin": "GPIO35",
+    "targetPin": "OUT"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "shaft_vibration_sensor_accelerometer",
+    "sourcePin": "GPIO21",
+    "targetPin": "SDA"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "shaft_vibration_sensor_accelerometer",
+    "sourcePin": "GPIO22",
+    "targetPin": "SCL"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "bearing_temperature_sensor_pt100",
+    "sourcePin": "GPIO32",
+    "targetPin": "DATA"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "coil_voltage_monitor_ads1115",
+    "sourcePin": "GPIO21",
+    "targetPin": "SDA"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "coil_voltage_monitor_ads1115",
+    "sourcePin": "GPIO22",
+    "targetPin": "SCL"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "coil_current_monitor_acs712",
+    "sourcePin": "GPIO33",
+    "targetPin": "OUT"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "ripple_detection_sensor_module",
+    "sourcePin": "GPIO36",
+    "targetPin": "OUT"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "oil_temperature_sensor_ds18b20",
+    "sourcePin": "GPIO27",
+    "targetPin": "DATA"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "ambient_temperature_sensor_dht11",
+    "sourcePin": "GPIO26",
+    "targetPin": "DATA"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "hall_effect_sensors_array",
+    "sourcePin": "GPIO18",
+    "targetPin": "OUT1"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "flux_density_probe_fgs",
+    "sourcePin": "GPIO19",
+    "targetPin": "OUT"
+  },
+  {
+    "type": "power",
+    "source": "esp32_controller_board",
+    "target": "primary_circulation_pump",
+    "sourcePin": "GPIO25",
+    "targetPin": "PWM_IN"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "flow_meter_sensor",
+    "sourcePin": "GPIO16",
+    "targetPin": "OUT"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "can_transceiver_module",
+    "sourcePin": "GPIO5",
+    "targetPin": "CS"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "can_transceiver_module",
+    "sourcePin": "GPIO18",
+    "targetPin": "SCK"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "can_transceiver_module",
+    "sourcePin": "GPIO19",
+    "targetPin": "MISO"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "can_transceiver_module",
+    "sourcePin": "GPIO23",
+    "targetPin": "MOSI"
+  },
+  {
+    "type": "data",
+    "source": "can_transceiver_module",
+    "target": "rj45_shielded_ethernet_jack",
+    "sourcePin": "CAN_H",
+    "targetPin": "TX+"
+  },
+  {
+    "type": "data",
+    "source": "can_transceiver_module",
+    "target": "rj45_shielded_ethernet_jack",
+    "sourcePin": "CAN_L",
+    "targetPin": "TX-"
+  },
+  {
+    "type": "data",
+    "source": "internal_coil_20awg_450turns",
+    "target": "small_signal_transformer",
+    "voltage": "mV AC",
+    "sourcePin": "COIL_OUT1",
+    "targetPin": "PRI_IN1"
+  },
+  {
+    "type": "data",
+    "source": "internal_coil_20awg_450turns",
+    "target": "small_signal_transformer",
+    "voltage": "mV AC",
+    "sourcePin": "COIL_OUT2",
+    "targetPin": "PRI_IN2"
+  },
+  {
+    "type": "data",
+    "source": "casimir_plate_cartridge",
+    "target": "low_noise_preamp_module",
+    "voltage": "fV - pV",
+    "sourcePin": "PLATE_1",
+    "targetPin": "VIN_P"
+  },
+  {
+    "type": "data",
+    "source": "casimir_plate_cartridge",
+    "target": "low_noise_preamp_module",
+    "voltage": "fV - pV",
+    "sourcePin": "PLATE_2",
+    "targetPin": "VIN_N"
+  },
+  {
+    "type": "power",
+    "source": "grounding_bus_bar",
+    "target": "main_power_entry_module",
+    "voltage": "GND",
+    "sourcePin": "GND",
+    "targetPin": "GND_PE"
+  },
+  {
+    "type": "power",
+    "source": "grounding_bus_bar",
+    "target": "buck_boost_converter_module",
+    "voltage": "GND",
+    "sourcePin": "GND",
+    "targetPin": "VOUT-"
+  },
+  {
+    "type": "power",
+    "source": "grounding_bus_bar",
+    "target": "power_supply_module_dual_rail",
+    "voltage": "GND",
+    "sourcePin": "GND",
+    "targetPin": "GND_IN"
+  },
+  {
+    "type": "power",
+    "source": "grounding_bus_bar",
+    "target": "esp32_controller_board",
+    "voltage": "GND",
+    "sourcePin": "GND",
+    "targetPin": "GND"
+  },
+  {
+    "type": "data",
+    "source": "torque_load_cell",
+    "target": "load_cell_amplifier_hx711",
+    "voltage": "5V",
+    "sourcePin": "RED_VCC",
+    "targetPin": "E+"
+  },
+  {
+    "type": "data",
+    "source": "torque_load_cell",
+    "target": "load_cell_amplifier_hx711",
+    "voltage": "GND",
+    "sourcePin": "BLK_GND",
+    "targetPin": "E-"
+  },
+  {
+    "type": "data",
+    "source": "torque_load_cell",
+    "target": "load_cell_amplifier_hx711",
+    "voltage": "mV",
+    "sourcePin": "GRN_SIG+",
+    "targetPin": "A+"
+  },
+  {
+    "type": "data",
+    "source": "torque_load_cell",
+    "target": "load_cell_amplifier_hx711",
+    "voltage": "mV",
+    "sourcePin": "WHT_SIG-",
+    "targetPin": "A-"
+  },
+  {
+    "type": "data",
+    "source": "load_cell_amplifier_hx711",
+    "target": "esp32_controller_board",
+    "voltage": "3.3V",
+    "sourcePin": "DT",
+    "targetPin": "GPIO4"
+  },
+  {
+    "type": "data",
+    "source": "load_cell_amplifier_hx711",
+    "target": "esp32_controller_board",
+    "voltage": "3.3V",
+    "sourcePin": "SCK",
+    "targetPin": "GPIO0"
+  },
+  {
+    "type": "power",
+    "source": "load_cell_amplifier_hx711",
+    "target": "esp32_controller_board",
+    "voltage": "3.3V",
+    "sourcePin": "VCC",
+    "targetPin": "3V3"
+  },
+  {
+    "type": "power",
+    "source": "load_cell_amplifier_hx711",
+    "target": "esp32_controller_board",
+    "voltage": "GND",
+    "sourcePin": "GND",
+    "targetPin": "GND"
+  },
+  {
+    "type": "power",
+    "source": "esp32_controller_board",
+    "target": "thermal_camera_amg8833",
+    "voltage": "3.3V",
+    "sourcePin": "3V3",
+    "targetPin": "VIN"
+  },
+  {
+    "type": "power",
+    "source": "esp32_controller_board",
+    "target": "thermal_camera_amg8833",
+    "voltage": "GND",
+    "sourcePin": "GND",
+    "targetPin": "GND"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "thermal_camera_amg8833",
+    "voltage": "3.3V",
+    "sourcePin": "GPIO21",
+    "targetPin": "SDA"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "thermal_camera_amg8833",
+    "voltage": "3.3V",
+    "sourcePin": "GPIO22",
+    "targetPin": "SCL"
+  },
+  {
+    "type": "data",
+    "source": "rj45_shielded_ethernet_jack",
+    "target": "viability_processing_server",
+    "voltage": "Differential",
+    "sourcePin": "TX+",
+    "targetPin": "ETH"
+  },
+  {
+    "type": "power",
+    "source": "buck_boost_converter_module",
+    "target": "viability_processing_server",
+    "voltage": "5V",
+    "sourcePin": "VOUT+",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "buck_boost_converter_module",
+    "target": "viability_processing_server",
+    "voltage": "GND",
+    "sourcePin": "VOUT-",
+    "targetPin": "GND"
+  },
+  {
+    "type": "power",
+    "source": "solar_panel_input_terminals",
+    "target": "solar_charge_controller_mppt",
+    "voltage": "18V-40V",
+    "sourcePin": "TERMINAL",
+    "targetPin": "PV+"
+  },
+  {
+    "type": "power",
+    "source": "solar_charge_controller_mppt",
+    "target": "lifepo4_battery_bank",
+    "voltage": "14.4V",
+    "sourcePin": "BATT+",
+    "targetPin": "POS"
+  },
+  {
+    "type": "power",
+    "source": "dc_power_shunt",
+    "target": "lifepo4_battery_bank",
+    "voltage": "GND",
+    "sourcePin": "BATT_NEG",
+    "targetPin": "NEG"
+  },
+  {
+    "type": "power",
+    "source": "solar_charge_controller_mppt",
+    "target": "dc_power_shunt",
+    "voltage": "GND",
+    "sourcePin": "BATT-",
+    "targetPin": "LOAD_NEG"
+  },
+  {
+    "type": "power",
+    "source": "lifepo4_battery_bank",
+    "target": "off_grid_inverter",
+    "voltage": "12.8V",
+    "sourcePin": "POS",
+    "targetPin": "DC_IN+"
+  },
+  {
+    "type": "power",
+    "source": "dc_power_shunt",
+    "target": "off_grid_inverter",
+    "voltage": "GND",
+    "sourcePin": "LOAD_NEG",
+    "targetPin": "DC_IN-"
+  },
+  {
+    "type": "power",
+    "source": "output_terminal_block_positive",
+    "target": "lifepo4_battery_bank",
+    "voltage": "12V-14V",
+    "sourcePin": "OUT",
+    "targetPin": "POS"
+  },
+  {
+    "type": "power",
+    "source": "output_terminal_block_negative",
+    "target": "dc_power_shunt",
+    "voltage": "GND",
+    "sourcePin": "OUT",
+    "targetPin": "LOAD_NEG"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "dc_power_shunt",
+    "voltage": "3.3V",
+    "sourcePin": "GPIO23",
+    "targetPin": "AUX"
+  },
+  {
+    "type": "power",
+    "source": "dc_power_shunt",
+    "target": "voltage_regulator",
+    "voltage": "GND",
+    "sourcePin": "LOAD_NEG",
+    "targetPin": "VIN-"
+  },
+  {
+    "type": "power",
+    "source": "dc_power_shunt",
+    "target": "motor_driver",
+    "voltage": "GND",
+    "sourcePin": "LOAD_NEG",
+    "targetPin": "VIN-"
+  },
+  {
+    "type": "power",
+    "source": "output_terminal_block_positive",
+    "target": "lifepo4_battery_bank",
+    "voltage": "14.4V",
+    "sourcePin": "OUT",
+    "targetPin": "POS"
+  },
+  {
+    "type": "power",
+    "source": "output_terminal_block_negative",
+    "target": "dc_power_shunt",
+    "voltage": "GND",
+    "sourcePin": "OUT",
+    "targetPin": "LOAD_NEG"
+  },
+  {
+    "type": "power",
+    "source": "esp32_controller_board",
+    "target": "can_transceiver_module",
+    "voltage": "3.3V",
+    "sourcePin": "3V3",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "voltage_regulator",
+    "target": "relay_module_dc_control",
+    "sourcePin": "VOUT-",
+    "targetPin": "GND"
+  },
+  {
+    "type": "power",
+    "source": "lifepo4_battery_bank",
+    "target": "off_grid_inverter",
+    "sourcePin": "NEG",
+    "targetPin": "DC_IN-"
+  },
+  {
+    "type": "power",
+    "source": "esp32_controller_board",
+    "target": "can_transceiver_module",
+    "sourcePin": "GND",
+    "targetPin": "GND"
+  },
+  {
+    "type": "data",
+    "source": "i2c_bus_hub",
+    "target": "esp32_controller_board",
+    "protocol": "i2c",
+    "sourcePin": "SDA",
+    "targetPin": "GPIO21"
+  },
+  {
+    "type": "data",
+    "source": "i2c_bus_hub",
+    "target": "esp32_controller_board",
+    "protocol": "i2c",
+    "sourcePin": "SCL",
+    "targetPin": "GPIO22"
+  },
+  {
+    "type": "power",
+    "source": "lifepo4_battery_bank",
+    "target": "voltage_regulator",
+    "voltage": "12.8V",
+    "sourcePin": "POS",
+    "targetPin": "VIN+"
+  },
+  {
+    "type": "power",
+    "source": "lifepo4_battery_bank",
+    "target": "motor_driver",
+    "voltage": "12.8V",
+    "sourcePin": "POS",
+    "targetPin": "VIN+"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "viability_processing_server",
+    "protocol": "uart",
+    "sourcePin": "GPIO1",
+    "targetPin": "RX"
+  },
+  {
+    "type": "data",
+    "source": "viability_processing_server",
+    "target": "esp32_controller_board",
+    "protocol": "uart",
+    "sourcePin": "TX",
+    "targetPin": "GPIO3"
+  },
+  {
+    "type": "power",
+    "source": "solar_panel_input_terminals",
+    "target": "solar_charge_controller_mppt",
+    "voltage": "0V",
+    "sourcePin": "TERMINAL_NEG",
+    "targetPin": "PV-"
+  },
+  {
+    "type": "power",
+    "source": "high_current_bus_bar",
+    "target": "output_terminal_block_positive",
+    "voltage": "24V-48V DC",
+    "sourcePin": "OUT",
+    "targetPin": "IN"
+  },
+  {
+    "type": "power",
+    "source": "high_current_bridge_rectifier",
+    "target": "smoothing_capacitor",
+    "sourcePin": "DC+",
+    "targetPin": "POS"
+  },
+  {
+    "type": "power",
+    "source": "high_current_bridge_rectifier",
+    "target": "smoothing_capacitor",
+    "sourcePin": "DC-",
+    "targetPin": "NEG"
+  },
+  {
+    "type": "power",
+    "source": "high_current_bridge_rectifier",
+    "target": "output_terminal_block_negative",
+    "sourcePin": "DC-",
+    "targetPin": "IN"
+  },
+  {
+    "type": "power",
+    "source": "voltage_regulator",
+    "target": "active_cooling_fan_rectifier",
+    "voltage": "12V",
+    "sourcePin": "VOUT+",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "voltage_regulator",
+    "target": "active_cooling_fan_rectifier",
+    "voltage": "GND",
+    "sourcePin": "VOUT-",
+    "targetPin": "GND"
+  },
+  {
+    "type": "power",
+    "source": "lifepo4_battery_bank",
+    "target": "grid_tie_inverter_5kw",
+    "voltage": "12.8V",
+    "sourcePin": "POS",
+    "targetPin": "DC_IN+"
+  },
+  {
+    "type": "power",
+    "source": "dc_power_shunt",
+    "target": "grid_tie_inverter_5kw",
+    "voltage": "GND",
+    "sourcePin": "LOAD_NEG",
+    "targetPin": "DC_IN-"
+  },
+  {
+    "type": "power",
+    "source": "grid_tie_inverter_5kw",
+    "target": "manual_transfer_switch",
+    "voltage": "110V AC",
+    "sourcePin": "AC_OUT_L",
+    "targetPin": "GEN_L"
+  },
+  {
+    "type": "power",
+    "source": "grid_tie_inverter_5kw",
+    "target": "manual_transfer_switch",
+    "voltage": "0V AC",
+    "sourcePin": "AC_OUT_N",
+    "targetPin": "GEN_N"
+  },
+  {
+    "type": "power",
+    "source": "manual_transfer_switch",
+    "target": "ac_distribution_panel",
+    "voltage": "110V AC",
+    "sourcePin": "LOAD_L",
+    "targetPin": "BUS_L"
+  },
+  {
+    "type": "power",
+    "source": "manual_transfer_switch",
+    "target": "ac_distribution_panel",
+    "voltage": "0V AC",
+    "sourcePin": "LOAD_N",
+    "targetPin": "BUS_N"
+  },
+  {
+    "type": "power",
+    "source": "ac_distribution_panel",
+    "target": "pzem_004t_energy_meter",
+    "sourcePin": "BUS_L",
+    "targetPin": "L_IN"
+  },
+  {
+    "type": "power",
+    "source": "ac_distribution_panel",
+    "target": "pzem_004t_energy_meter",
+    "sourcePin": "BUS_N",
+    "targetPin": "N_IN"
+  },
+  {
+    "type": "power",
+    "source": "esp32_controller_board",
+    "target": "pzem_004t_energy_meter",
+    "sourcePin": "3V3",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "esp32_controller_board",
+    "target": "pzem_004t_energy_meter",
+    "sourcePin": "GND",
+    "targetPin": "GND"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "pzem_004t_energy_meter",
+    "voltage": "3.3V UART",
+    "sourcePin": "GPIO17",
+    "targetPin": "RX"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "pzem_004t_energy_meter",
+    "voltage": "3.3V UART",
+    "sourcePin": "GPIO16",
+    "targetPin": "TX"
+  },
+  {
+    "type": "data",
+    "source": "si5351_clock_gen",
+    "target": "i2c_bus_hub",
+    "voltage": "3.3V",
+    "sourcePin": "SDA",
+    "targetPin": "SDA"
+  },
+  {
+    "type": "data",
+    "source": "si5351_clock_gen",
+    "target": "i2c_bus_hub",
+    "voltage": "3.3V",
+    "sourcePin": "SCL",
+    "targetPin": "SCL"
+  },
+  {
+    "type": "data",
+    "source": "si5351_clock_gen",
+    "target": "esp32_controller_board",
+    "voltage": "3.3V LVCMOS",
+    "sourcePin": "CLK0",
+    "targetPin": "GPIO2"
+  },
+  {
+    "type": "power",
+    "source": "high_current_bridge_rectifier",
+    "target": "supercapacitor_buffer_bank",
+    "sourcePin": "DC-",
+    "targetPin": "NEG"
+  },
+  {
+    "type": "power",
+    "source": "high_current_bridge_rectifier",
+    "target": "supercapacitor_buffer_bank",
+    "sourcePin": "DC+",
+    "targetPin": "POS"
+  },
+  {
+    "type": "power",
+    "source": "low_noise_preamp_module",
+    "target": "instrument_ground_plane",
+    "sourcePin": "GND",
+    "targetPin": "GND_INST"
+  },
+  {
+    "type": "power",
+    "source": "high_gain_op_amp",
+    "target": "instrument_ground_plane",
+    "sourcePin": "GND",
+    "targetPin": "GND_INST"
+  },
+  {
+    "type": "power",
+    "source": "buck_boost_converter_module",
+    "target": "linear_psu_instrumentation",
+    "voltage": "0V",
+    "sourcePin": "VOUT-",
+    "targetPin": "GND"
+  },
+  {
+    "type": "power",
+    "source": "buck_boost_converter_module",
+    "target": "linear_psu_instrumentation",
+    "voltage": "12V",
+    "sourcePin": "VOUT+",
+    "targetPin": "VIN"
+  },
+  {
+    "type": "power",
+    "source": "linear_psu_instrumentation",
+    "target": "low_noise_preamp_module",
+    "voltage": "5V Clean",
+    "sourcePin": "VOUT",
+    "targetPin": "REF"
+  },
+  {
+    "type": "data",
+    "source": "low_noise_preamp_module",
+    "target": "high_speed_adc_ads1256",
+    "voltage": "mV",
+    "sourcePin": "VOUT",
+    "targetPin": "AIN0"
+  },
+  {
+    "type": "power",
+    "source": "voltage_regulator",
+    "target": "active_oil_cooler",
+    "voltage": "12V",
+    "sourcePin": "VOUT+",
+    "targetPin": "VCC"
+  },
+  {
+    "type": "power",
+    "source": "voltage_regulator",
+    "target": "active_oil_cooler",
+    "voltage": "0V",
+    "sourcePin": "VOUT-",
+    "targetPin": "GND"
+  },
+  {
+    "type": "power",
+    "source": "instrument_ground_plane",
+    "target": "frame_aluminum_extrusion_kit",
+    "voltage": "0V",
+    "sourcePin": "GND_INST",
+    "targetPin": "GND"
+  },
+  {
+    "type": "data",
+    "source": "high_speed_hall_array_highres",
+    "target": "i2c_bus_hub",
+    "voltage": "3.3V",
+    "sourcePin": "SDA",
+    "targetPin": "SDA"
+  },
+  {
+    "type": "data",
+    "source": "high_speed_hall_array_highres",
+    "target": "i2c_bus_hub",
+    "voltage": "3.3V",
+    "sourcePin": "SCL",
+    "targetPin": "SCL"
+  },
+  {
+    "type": "power",
+    "source": "high_speed_hall_array_highres",
+    "target": "esp32_controller_board",
+    "sourcePin": "VCC",
+    "targetPin": "3V3"
+  },
+  {
+    "type": "power",
+    "source": "high_speed_hall_array_highres",
+    "target": "esp32_controller_board",
+    "sourcePin": "GND",
+    "targetPin": "GND"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "digital_isolator_spi",
+    "voltage": "3.3V",
+    "sourcePin": "GPIO14",
+    "targetPin": "SCLK_IN"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "digital_isolator_spi",
+    "voltage": "3.3V",
+    "sourcePin": "GPIO13",
+    "targetPin": "MOSI_IN"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "digital_isolator_spi",
+    "voltage": "3.3V",
+    "sourcePin": "GPIO5",
+    "targetPin": "CS_IN"
+  },
+  {
+    "type": "data",
+    "source": "digital_isolator_spi",
+    "target": "esp32_controller_board",
+    "voltage": "3.3V",
+    "sourcePin": "MISO_OUT",
+    "targetPin": "GPIO12"
+  },
+  {
+    "type": "data",
+    "source": "digital_isolator_spi",
+    "target": "high_speed_adc_ads1256",
+    "voltage": "3.3V isolated",
+    "sourcePin": "SCLK_OUT",
+    "targetPin": "SCLK"
+  },
+  {
+    "type": "data",
+    "source": "digital_isolator_spi",
+    "target": "high_speed_adc_ads1256",
+    "voltage": "3.3V isolated",
+    "sourcePin": "MOSI_OUT",
+    "targetPin": "DIN"
+  },
+  {
+    "type": "data",
+    "source": "digital_isolator_spi",
+    "target": "high_speed_adc_ads1256",
+    "voltage": "3.3V isolated",
+    "sourcePin": "CS_OUT",
+    "targetPin": "CS"
+  },
+  {
+    "type": "data",
+    "source": "high_speed_adc_ads1256",
+    "target": "digital_isolator_spi",
+    "voltage": "3.3V isolated",
+    "sourcePin": "DOUT",
+    "targetPin": "MISO_IN"
+  },
+  {
+    "type": "power",
+    "source": "linear_psu_instrumentation",
+    "target": "digital_isolator_spi",
+    "voltage": "5V isolated",
+    "sourcePin": "VOUT",
+    "targetPin": "VDD2"
+  },
+  {
+    "type": "power",
+    "source": "instrument_ground_plane",
+    "target": "digital_isolator_spi",
+    "voltage": "0V isolated",
+    "sourcePin": "GND_INST",
+    "targetPin": "GND2"
+  },
+  {
+    "type": "data",
+    "source": "vacuum_gauge_digital",
+    "target": "esp32_controller_board",
+    "voltage": "0-3.3V",
+    "sourcePin": "OUT",
+    "targetPin": "GPIO39"
+  },
+  {
+    "type": "power",
+    "source": "vacuum_gauge_digital",
+    "target": "esp32_controller_board",
+    "sourcePin": "VCC",
+    "targetPin": "3V3"
+  },
+  {
+    "type": "power",
+    "source": "vacuum_gauge_digital",
+    "target": "esp32_controller_board",
+    "sourcePin": "GND",
+    "targetPin": "GND"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "relay_module_dc_control",
+    "voltage": "3.3V",
+    "sourcePin": "GPIO27",
+    "targetPin": "IN"
+  },
+  {
+    "type": "power",
+    "source": "linear_psu_instrumentation",
+    "target": "coaxial_signal_cable",
+    "voltage": "5V Clean",
+    "sourcePin": "VOUT",
+    "targetPin": "CORE"
+  },
+  {
+    "type": "power",
+    "source": "instrument_ground_plane",
+    "target": "coaxial_signal_cable",
+    "voltage": "0V",
+    "sourcePin": "GND_INST",
+    "targetPin": "SHIELD"
+  },
+  {
+    "type": "data",
+    "source": "low_noise_preamp_module",
+    "target": "coaxial_signal_cable",
+    "voltage": "mV",
+    "sourcePin": "VOUT",
+    "targetPin": "CORE"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "vacuum_regulator_controller",
+    "voltage": "3.3V",
+    "sourcePin": "GPIO26",
+    "targetPin": "OUT1"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "ssr_vacuum_pump",
+    "voltage": "3.3V",
+    "sourcePin": "GPIO25",
+    "targetPin": "IN_POS"
+  },
+  {
+    "type": "power",
+    "source": "grounding_bus_bar",
+    "target": "ssr_vacuum_pump",
+    "voltage": "0V",
+    "sourcePin": "GND",
+    "targetPin": "IN_NEG"
+  },
+  {
+    "type": "power",
+    "source": "main_power_entry_module",
+    "target": "ssr_vacuum_pump",
+    "voltage": "110V AC",
+    "sourcePin": "OUT_L",
+    "targetPin": "AC_L1"
+  },
+  {
+    "type": "power",
+    "source": "ssr_vacuum_pump",
+    "target": "vacuum_pump_2stage",
+    "voltage": "110V AC",
+    "sourcePin": "AC_L2",
+    "targetPin": "AC_L"
+  },
+  {
+    "type": "data",
+    "source": "i2c_bus_hub",
+    "target": "casimir_differential_sensor",
+    "voltage": "3.3V",
+    "sourcePin": "SDA",
+    "targetPin": "SDA"
+  },
+  {
+    "type": "data",
+    "source": "i2c_bus_hub",
+    "target": "casimir_differential_sensor",
+    "voltage": "3.3V",
+    "sourcePin": "SCL",
+    "targetPin": "SCL"
+  },
+  {
+    "type": "power",
+    "source": "high_current_bus_bar",
+    "target": "sensor_feedback_buck_converter",
+    "voltage": "24V-48V",
+    "sourcePin": "OUT",
+    "targetPin": "VIN_POS"
+  },
+  {
+    "type": "power",
+    "source": "high_current_bridge_rectifier",
+    "target": "sensor_feedback_buck_converter",
+    "voltage": "0V",
+    "sourcePin": "DC-",
+    "targetPin": "VIN_NEG"
+  },
+  {
+    "type": "power",
+    "source": "sensor_feedback_buck_converter",
+    "target": "esp32_controller_board",
+    "voltage": "5V",
+    "sourcePin": "VOUT_POS",
+    "targetPin": "VIN"
+  },
+  {
+    "type": "power",
+    "source": "sensor_feedback_buck_converter",
+    "target": "esp32_controller_board",
+    "voltage": "0V",
+    "sourcePin": "VOUT_NEG",
+    "targetPin": "GND"
+  },
+  {
+    "type": "power",
+    "source": "silver_plated_helical_coils",
+    "target": "high_voltage_transformer_stage_2",
+    "voltage": "mV AC",
+    "sourcePin": "AC_OUT1",
+    "targetPin": "IN1"
+  },
+  {
+    "type": "power",
+    "source": "high_voltage_transformer_stage_2",
+    "target": "secondary_bridge_rectifier",
+    "voltage": "High V AC",
+    "sourcePin": "OUT1",
+    "targetPin": "AC1"
+  },
+  {
+    "type": "power",
+    "source": "high_voltage_transformer_stage_2",
+    "target": "secondary_bridge_rectifier",
+    "voltage": "High V AC",
+    "sourcePin": "OUT2",
+    "targetPin": "AC2"
+  },
+  {
+    "type": "power",
+    "source": "secondary_bridge_rectifier",
+    "target": "high_current_bus_bar",
+    "voltage": "Regulated High V DC",
+    "sourcePin": "POS",
+    "targetPin": "IN_2"
+  },
+  {
+    "type": "power",
+    "source": "secondary_bridge_rectifier",
+    "target": "high_current_bridge_rectifier",
+    "voltage": "GND",
+    "sourcePin": "NEG",
+    "targetPin": "DC-"
+  },
+  {
+    "type": "data",
+    "source": "esp32_controller_board",
+    "target": "pulse_sync_mosfet_module",
+    "voltage": "3.3V Logic",
+    "sourcePin": "GPIO13",
+    "targetPin": "IN"
+  },
+  {
+    "type": "power",
+    "source": "supercapacitor_buffer_bank",
+    "target": "pulse_sync_mosfet_module",
+    "voltage": "24-48V",
+    "sourcePin": "POS",
+    "targetPin": "DRAIN"
+  },
+  {
+    "type": "power",
+    "source": "pulse_sync_mosfet_module",
+    "target": "high_current_bus_bar",
+    "voltage": "Pulsed High V",
+    "sourcePin": "SOURCE",
+    "targetPin": "IN_1"
+  },
+  {
+    "type": "data",
+    "source": "faraday_cup_collector",
+    "target": "electrometer_amplifier",
+    "voltage": "fA range",
+    "sourcePin": "COLLECTOR_OUT",
+    "targetPin": "IN_P"
+  },
+  {
+    "type": "power",
+    "source": "faraday_cup_collector",
+    "target": "instrument_ground_plane",
+    "voltage": "0V",
+    "sourcePin": "SHIELD_GND",
+    "targetPin": "GND_INST"
+  },
+  {
+    "type": "data",
+    "source": "electrometer_amplifier",
+    "target": "high_speed_adc_ads1256",
+    "voltage": "0-5V",
+    "sourcePin": "VOUT",
+    "targetPin": "AIN1"
+  },
+  {
+    "type": "power",
+    "source": "power_supply_module_dual_rail",
+    "target": "electrometer_amplifier",
+    "voltage": "+5V",
+    "sourcePin": "VOUT+",
+    "targetPin": "VCC_POS"
+  },
+  {
+    "type": "power",
+    "source": "power_supply_module_dual_rail",
+    "target": "electrometer_amplifier",
+    "voltage": "-5V",
+    "sourcePin": "VOUT-",
+    "targetPin": "VCC_NEG"
+  },
+  {
+    "type": "power",
+    "source": "instrument_ground_plane",
+    "target": "electrometer_amplifier",
+    "voltage": "0V",
+    "sourcePin": "GND_INST",
+    "targetPin": "GND"
+  },
+  {
+    "type": "data",
+    "source": "electrometer_amplifier",
+    "target": "electrometer_amplifier",
+    "voltage": "Equipotential",
+    "sourcePin": "GUARD",
+    "targetPin": "IN_N"
+  }
+]

@@ -1,0 +1,677 @@
+[
+  {
+    "label": "M3 bolts",
+    "source": "frame_aluminum_extrusion_kit",
+    "target": "base_plate_hardwood"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "motor_mount_3d_printed",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "picoammeter_nanovoltmeter_stand",
+    "target": "base_plate_hardwood"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "oscilloscope_mount",
+    "target": "base_plate_hardwood"
+  },
+  {
+    "label": "mount",
+    "source": "motor_mount_3d_printed",
+    "target": "motor_driver"
+  },
+  {
+    "label": "mount",
+    "source": "picoammeter_nanovoltmeter_stand",
+    "target": "picoammeter_nanovoltmeter"
+  },
+  {
+    "label": "mount",
+    "source": "oscilloscope_mount",
+    "target": "oscilloscope"
+  },
+  {
+    "label": "mount",
+    "source": "output_terminal_block_positive_mount",
+    "target": "output_terminal_block_positive"
+  },
+  {
+    "label": "mount",
+    "source": "output_terminal_block_negative_mount",
+    "target": "output_terminal_block_negative"
+  },
+  {
+    "label": "mount",
+    "source": "high_gain_op_amp_mount",
+    "target": "high_gain_op_amp"
+  },
+  {
+    "label": "mount",
+    "source": "load_led_mount",
+    "target": "load_led"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "motor_driver",
+    "target": "motor_mount_3d_printed"
+  },
+  {
+    "label": "Mount",
+    "source": "small_signal_transformer",
+    "target": "transformer_mount"
+  },
+  {
+    "label": "Mount",
+    "source": "precision_rectifier_opamp",
+    "target": "precision_rectifier_mount"
+  },
+  {
+    "label": "Mount",
+    "source": "low_noise_preamp_module",
+    "target": "low_noise_preamp_mount"
+  },
+  {
+    "label": "Mount",
+    "source": "signal_mixer_opamp",
+    "target": "signal_mixer_mount"
+  },
+  {
+    "label": "Mount",
+    "source": "power_supply_module_dual_rail",
+    "target": "dual_rail_power_mount"
+  },
+  {
+    "label": "Mount",
+    "source": "relay_module_dc_control",
+    "target": "relay_mount"
+  },
+  {
+    "label": "fastens",
+    "source": "m3_mounting_screws_bulk",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "fastens",
+    "source": "m3_hex_nuts_bulk",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "fastens",
+    "source": "m3_mounting_screws_bulk",
+    "target": "base_plate_hardwood"
+  },
+  {
+    "label": "fastens",
+    "source": "m3_hex_nuts_bulk",
+    "target": "base_plate_hardwood"
+  },
+  {
+    "label": "clamps",
+    "source": "tubing_hose_clamps",
+    "target": "oil_compatible_tubing"
+  },
+  {
+    "label": "Motor shaft connection",
+    "source": "motor_mount_3d_printed",
+    "target": "precision_shaft_4140_steel"
+  },
+  {
+    "label": "Press fit",
+    "source": "angular_contact_bearing_7204_upper",
+    "target": "precision_shaft_4140_steel"
+  },
+  {
+    "label": "Press fit",
+    "source": "angular_contact_bearing_7204_lower",
+    "target": "precision_shaft_4140_steel"
+  },
+  {
+    "label": "Clamp",
+    "source": "shaft_collar_20mm",
+    "target": "precision_shaft_4140_steel"
+  },
+  {
+    "label": "M8 bolts",
+    "source": "vibration_damping_mounts",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "coil_support_cage_columns",
+    "target": "base_plate_hardwood"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "coil_support_cage_columns",
+    "target": "coil_ring_upper_polycarbonate"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "coil_support_cage_columns",
+    "target": "coil_ring_lower_polycarbonate"
+  },
+  {
+    "label": "Mount",
+    "source": "internal_coil_cartridge_assembly",
+    "target": "internal_coil_20awg_450turns"
+  },
+  {
+    "label": "Quick-lock mount",
+    "source": "internal_coil_cartridge_assembly",
+    "target": "casimir_plate_cartridge"
+  },
+  {
+    "label": "Attached",
+    "source": "copper_mesh_faraday_cage",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "grounding_bus_bar",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "isolated_instrumentation_compartment",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "Proximity mount",
+    "source": "rpm_sensor_magnetic",
+    "target": "precision_shaft_4140_steel"
+  },
+  {
+    "label": "Adhesive mount",
+    "source": "shaft_vibration_sensor_accelerometer",
+    "target": "angular_contact_bearing_7204_upper"
+  },
+  {
+    "label": "Surface mount",
+    "source": "bearing_temperature_sensor_pt100",
+    "target": "angular_contact_bearing_7204_upper"
+  },
+  {
+    "label": "Surface mount",
+    "source": "bearing_temperature_sensor_pt100",
+    "target": "angular_contact_bearing_7204_lower"
+  },
+  {
+    "label": "Clamped/M3 bolts",
+    "source": "mineral_oil_reservoir_large",
+    "target": "base_plate_hardwood"
+  },
+  {
+    "label": "Submerged",
+    "source": "primary_circulation_pump",
+    "target": "mineral_oil_reservoir_large"
+  },
+  {
+    "label": "Inline",
+    "source": "flow_meter_sensor",
+    "target": "oil_compatible_tubing"
+  },
+  {
+    "label": "Inline",
+    "source": "inline_fluid_filter",
+    "target": "oil_compatible_tubing"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "heat_exchanger_passive",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "Mounted",
+    "source": "return_manifold_3d_printed",
+    "target": "mineral_oil_reservoir_large"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "central_control_panel_enclosure",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "M3 standoffs",
+    "source": "esp32_controller_board",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "Stacked header",
+    "source": "data_acquisition_shield_sd_usb",
+    "target": "esp32_controller_board"
+  },
+  {
+    "label": "Panel mount",
+    "source": "emergency_shutdown_button",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "Panel mount",
+    "source": "main_power_disconnect_switch",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M3 standoffs",
+    "source": "buck_boost_converter_module",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "Panel mount",
+    "source": "output_protection_fuse_holder",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M3 standoffs",
+    "source": "overcurrent_protection_module",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M3 standoffs",
+    "source": "reverse_polarity_protection_diode",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "rotor_containment_shield_polycarbonate",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "M3 standoffs",
+    "source": "can_transceiver_module",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "Panel mount",
+    "source": "rj45_shielded_ethernet_jack",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "Panel mount",
+    "source": "main_power_entry_module",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "Submerged",
+    "source": "oil_temperature_sensor_ds18b20",
+    "target": "mineral_oil_reservoir_large"
+  },
+  {
+    "label": "tubing_hose_clamps",
+    "source": "oil_compatible_tubing",
+    "target": "primary_circulation_pump"
+  },
+  {
+    "label": "tubing_hose_clamps",
+    "source": "oil_compatible_tubing",
+    "target": "mineral_oil_reservoir_large"
+  },
+  {
+    "label": "Sensor leads",
+    "source": "coil_voltage_monitor_ads1115",
+    "target": "internal_coil_20awg_450turns"
+  },
+  {
+    "label": "Pass-through",
+    "source": "coil_current_monitor_acs712",
+    "target": "internal_coil_20awg_450turns"
+  },
+  {
+    "label": "M3 standoffs",
+    "source": "ambient_temperature_sensor_dht11",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "Mounted",
+    "source": "hall_effect_sensors_array",
+    "target": "coil_ring_upper_polycarbonate"
+  },
+  {
+    "label": "Integrated",
+    "source": "flux_density_probe_fgs",
+    "target": "internal_coil_cartridge_assembly"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "precision_rectifier_mount",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "transformer_mount",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "signal_mixer_mount",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "dual_rail_power_mount",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "relay_mount",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "high_gain_op_amp_mount",
+    "target": "isolated_instrumentation_compartment"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "low_noise_preamp_mount",
+    "target": "isolated_instrumentation_compartment"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "output_terminal_block_positive_mount",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "output_terminal_block_negative_mount",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "load_led_mount",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M5 T-nuts and bolts",
+    "source": "stator_adjustment_rails",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "3D printed carriage mount",
+    "source": "magnetic_gradient_array",
+    "target": "stator_adjustment_rails"
+  },
+  {
+    "label": "M4 bolts",
+    "source": "torque_load_cell",
+    "target": "motor_mount_3d_printed"
+  },
+  {
+    "label": "reaction arm mount",
+    "source": "torque_load_cell",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "M3 standoffs",
+    "source": "load_cell_amplifier_hx711",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "press fit",
+    "source": "thrust_bearing_51104",
+    "target": "precision_shaft_4140_steel"
+  },
+  {
+    "label": "compression fit",
+    "source": "mica_insulating_spacers",
+    "target": "casimir_plate_cartridge"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "thermal_camera_mount",
+    "target": "rotor_containment_shield_polycarbonate"
+  },
+  {
+    "label": "M2 screws",
+    "source": "thermal_camera_amg8833",
+    "target": "thermal_camera_mount"
+  },
+  {
+    "label": "M2.5 standoffs",
+    "source": "viability_processing_server",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M4 bolts",
+    "source": "solar_charge_controller_mppt",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "Heavy duty strap",
+    "source": "lifepo4_battery_bank",
+    "target": "base_plate_hardwood"
+  },
+  {
+    "label": "M4 bolts",
+    "source": "off_grid_inverter",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "Direct bolt to terminal",
+    "source": "dc_power_shunt",
+    "target": "lifepo4_battery_bank"
+  },
+  {
+    "label": "Nut and washer",
+    "source": "solar_panel_input_terminals",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M4 bolt and thermal paste",
+    "source": "high_current_bridge_rectifier",
+    "target": "heat_exchanger_passive"
+  },
+  {
+    "label": "3D printed shroud",
+    "source": "active_cooling_fan_rectifier",
+    "target": "high_current_bridge_rectifier"
+  },
+  {
+    "label": "M5 bolts",
+    "source": "high_current_bus_bar",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "3D printed carriage mount",
+    "source": "magnetic_gradient_array_scaled",
+    "target": "stator_adjustment_rails"
+  },
+  {
+    "label": "M5 bolts",
+    "source": "grid_tie_inverter_5kw",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "Wood screws",
+    "source": "ac_distribution_panel",
+    "target": "base_plate_hardwood"
+  },
+  {
+    "label": "Wood screws",
+    "source": "manual_transfer_switch",
+    "target": "base_plate_hardwood"
+  },
+  {
+    "label": "M3 standoffs",
+    "source": "pzem_004t_energy_meter",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M3 bolts",
+    "source": "inductive_coil_assembly_mount",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "Snap fit",
+    "source": "coil_retention_clips_3d_printed",
+    "target": "coil_ring_upper_polycarbonate"
+  },
+  {
+    "label": "Structural support",
+    "source": "inductive_coil_assembly_mount",
+    "target": "internal_coil_cartridge_assembly"
+  },
+  {
+    "label": "PETG clips",
+    "source": "silver_plated_helical_coils",
+    "target": "coil_ring_upper_polycarbonate"
+  },
+  {
+    "label": "M3 standoffs",
+    "source": "si5351_clock_gen",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "Rigid bracket",
+    "source": "supercapacitor_buffer_bank",
+    "target": "base_plate_hardwood"
+  },
+  {
+    "label": "Nylon standoffs",
+    "source": "instrument_ground_plane",
+    "target": "isolated_instrumentation_compartment"
+  },
+  {
+    "label": "Adhesive wrap",
+    "source": "em_shield_can",
+    "target": "internal_coil_cartridge_assembly"
+  },
+  {
+    "label": "M4 bolts",
+    "source": "oil_filter_housing",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "M4 bolts",
+    "source": "active_oil_cooler",
+    "target": "frame_aluminum_extrusion_kit"
+  },
+  {
+    "label": "Nylon standoffs",
+    "source": "linear_psu_instrumentation",
+    "target": "isolated_instrumentation_compartment"
+  },
+  {
+    "label": "M3 standoffs",
+    "source": "high_speed_adc_ads1256",
+    "target": "isolated_instrumentation_compartment"
+  },
+  {
+    "label": "Hose clamp",
+    "source": "oil_filter_housing",
+    "target": "oil_compatible_tubing"
+  },
+  {
+    "label": "Hose clamp",
+    "source": "active_oil_cooler",
+    "target": "oil_compatible_tubing"
+  },
+  {
+    "label": "Clamped",
+    "source": "vacuum_chamber_small",
+    "target": "base_plate_hardwood"
+  },
+  {
+    "label": "Internal mounting",
+    "source": "n55_hollow_magnet_upgrade",
+    "target": "vacuum_chamber_small"
+  },
+  {
+    "label": "Vacuum hose",
+    "source": "vacuum_pump_2stage",
+    "target": "vacuum_chamber_small"
+  },
+  {
+    "label": "Magnet end-cap mount",
+    "source": "high_speed_hall_array_highres",
+    "target": "precision_shaft_4140_steel"
+  },
+  {
+    "label": "M3 standoffs",
+    "source": "digital_isolator_spi",
+    "target": "isolated_instrumentation_compartment"
+  },
+  {
+    "label": "NPT thread mount",
+    "source": "vacuum_gauge_digital",
+    "target": "vacuum_chamber_small"
+  },
+  {
+    "label": "Cable tie mount",
+    "source": "coaxial_signal_cable",
+    "target": "isolated_instrumentation_compartment"
+  },
+  {
+    "label": "Threaded fitting",
+    "source": "vacuum_manifold_3d_printed",
+    "target": "vacuum_chamber_small"
+  },
+  {
+    "label": "Panel mount",
+    "source": "vacuum_regulator_controller",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M4 bolts and thermal pad",
+    "source": "ssr_vacuum_pump",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M3 standoffs",
+    "source": "sensor_feedback_buck_converter",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "Barbed fitting",
+    "source": "casimir_differential_sensor",
+    "target": "vacuum_manifold_3d_printed"
+  },
+  {
+    "label": "interference fit",
+    "source": "toroidal_flux_focuser",
+    "target": "silver_plated_helical_coils"
+  },
+  {
+    "label": "Keyed press fit",
+    "source": "carbon_fiber_rotor_mount",
+    "target": "precision_shaft_4140_steel"
+  },
+  {
+    "label": "M4 security bolts",
+    "source": "carbon_fiber_rotor_mount",
+    "target": "n55_hollow_magnet_upgrade"
+  },
+  {
+    "label": "M3 standoffs",
+    "source": "high_voltage_transformer_stage_2",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "M4 bolt and thermal paste",
+    "source": "secondary_bridge_rectifier",
+    "target": "heat_exchanger_passive"
+  },
+  {
+    "label": "M3 standoffs",
+    "source": "pulse_sync_mosfet_module",
+    "target": "central_control_panel_enclosure"
+  },
+  {
+    "label": "Vacuum flange mount",
+    "source": "faraday_cup_collector",
+    "target": "vacuum_chamber_small"
+  },
+  {
+    "label": "M2.5 nylon standoffs",
+    "source": "electrometer_amplifier",
+    "target": "isolated_instrumentation_compartment"
+  },
+  {
+    "label": "Alignment bracket",
+    "source": "faraday_cup_collector",
+    "target": "casimir_plate_cartridge"
+  }
+]
